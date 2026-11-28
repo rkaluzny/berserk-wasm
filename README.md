@@ -1,9 +1,9 @@
 # Berserk — WASM release assets
 
 Standalone release repository for the browser build of **Berserk**
-(C, licence: GPL-3.0+). The engine source and reproducible
-build script live in the main Ultra Analysis repository
-(`engines/` and `scripts/build-berserk.sh`).
+(C, licence: GPL-3.0+).
+
+Original repository: https://github.com/jhonnold/berserk.git
 
 ## Release files
 
